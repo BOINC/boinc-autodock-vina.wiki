@@ -38,7 +38,7 @@ At the moment, BOINC Central [supports molecular docking](https://boinc.berkeley
      <img src="ad4_input_files.png" alt="Input files for AutoDock4"/>
     </p>
 2. **Upload Input Files**: In the ["Job submission"->"File sandbox"](https://boinc.berkeley.edu/central/sandbox.php) section, upload zip files containing your receptor maps and ligand files.
-3. **Submit the Job**: Go to the ["Job submission"](https://boinc.berkeley.edu/central/submit.php) section, select AutoDock, and fill in the required fields:
+3. **Submit the Job**: Go to the ["Job submission"->"Submit jobs"](https://boinc.berkeley.edu/central/submit.php) section, select AutoDock, and fill in the required fields:
    - **Maps**: Select the zip file containing your receptor maps.
    - **Ligands**: Select the zip file containing your ligand files.
 
@@ -55,7 +55,7 @@ At the moment, BOINC Central [supports molecular docking](https://boinc.berkeley
      <img src="vina_input_files.png" alt="Input files for Vina"/>
     </p>
 2. **Upload Input Files**: In the ["Job submission"->"File sandbox"](https://boinc.berkeley.edu/central/sandbox.php) section, upload zip files containing your receptor and ligand files.
-3. **Submit the Job**: Go to the ["Job submission"](https://boinc.berkeley.edu/central/submit.php) section, select Vina, and fill in the required fields:
+3. **Submit the Job**: Go to the ["Job submission"->"Submit jobs"](https://boinc.berkeley.edu/central/submit.php) section, select Vina, and fill in the required fields:
    - **Receptor**: Select the zip file containing your receptor maps.
    - **Ligands**: Select the zip file containing your ligand files.
    - **Center**: Specify the center of the docking box (Angstrom) in the format `x,y,z` (e.g., `0,0,0`).
@@ -74,7 +74,7 @@ At the moment, BOINC Central [supports molecular docking](https://boinc.berkeley
      <img src="vinardo_input_files.png" alt="Input files for Vinardo"/>
     </p>
 2. **Upload Input Files**: In the ["Job submission"->"File sandbox"](https://boinc.berkeley.edu/central/sandbox.php) section, upload zip files containing your receptor and ligand files.
-3. **Submit the Job**: Go to the ["Job submission"](https://boinc.berkeley.edu/central/submit.php) section, select Vinardo, and fill in the required fields:
+3. **Submit the Job**: Go to the ["Job submission"->"Submit jobs"](https://boinc.berkeley.edu/central/submit.php) section, select Vinardo, and fill in the required fields:
    - **Receptor**: Select the zip file containing your receptor maps.
    - **Ligands**: Select the zip file containing your ligand files.
    - **Center**: Specify the center of the docking box (Angstrom) in the format `x,y,z` (e.g., `0,0,0`).
