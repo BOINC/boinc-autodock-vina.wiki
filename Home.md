@@ -12,6 +12,10 @@ In this article we will explore how to perform molecular docking using [AutoDock
 1. [Submitting a Vina Job](#submitting-a-vina-job)
 1. [Submitting a Vinardo Job](#submitting-a-vinardo-job)
 1. [Review Submitted Jobs](#review-submitted-jobs)
+1. [Alternative Method of Submitting Vina Jobs using Raccoon2](#alternative-method-of-submitting-vina-jobs-using-raccoon2)
+   1. [Installation](#installation)
+   1. [Usage](#usage)
+1. [Contact](#contact)
 
 ## What is BOINC?
 <p align="center">
