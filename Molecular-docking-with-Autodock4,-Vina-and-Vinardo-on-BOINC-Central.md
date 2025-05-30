@@ -97,7 +97,7 @@ After you got the results and saved them locally, you can retire batch. This wil
 If you prefer to use a graphical interface for submitting Vina jobs, you can use [Raccoon2](https://autodock.scripps.edu/resources/raccoon2/). Raccoon2 is a user-friendly tool that simplifies the process of preparing and reviewing Vina receptors and ligands. Unfortunately, Raccoon2 does not support submitting jobs to BOINC Central directly, but for your convenience we have made a plugin that allows you to submit Vina jobs to BOINC Central directly from Raccoon2. You can find the plugin [here](https://github.com/BOINC/Raccoon2_BOINC_Plugin).
 
 ### Installation
-To install the plugin, you need to have Raccoon2 1.5.7 installed (could be taken from [here](https://ccsb.scripps.edu/mgltools/downloads/)) and plugin downloaded from the [releases](https://github.com/BOINC/Raccoon2_BOINC_Plugin/releases/tag/v1.0.2)
+To install the plugin, you need to have Raccoon2 1.5.7 installed (could be taken from [here](https://ccsb.scripps.edu/mgltools/downloads/)) and plugin downloaded from the [releases](https://github.com/BOINC/Raccoon2_BOINC_Plugin/releases/tag/v1.0.4)
 
 Then, navigate to the `MGLTOOLS_FOLDER` folder, and put `raccoon2_boinc_installer.py` there,
 where `MGLTOOLS_FOLDER` is the folder where MGLTools is installed.
@@ -140,4 +140,16 @@ where `MGLTOOLS_FOLDER` is the folder where MGLTools is installed.
   <img src="raccoon2_config.png" alt="Raccoon2 docking parameters"/>
 </p>
 
-5. **Submit Job**: Click the "Submit" button on the Job manager tab to submit the job to BOINC Central.
+5. **Submit Job**: Click the "Submit" button on the Job manager tab to submit the job to BOINC Central. All your submitted jobs will be listed in the Job manager tab, and you can monitor their status.
+<p align="center">
+  <img src="raccoon2_job_manager.png" alt="Raccoon2 job submission page to BOINC Central"/>
+</p>
+
+6. **Review Results**: After the job is completed, you can download the results from the Job manager tab in Raccoon2 and review them later on the Analysis tab.
+<p align="center">
+  <img src="raccoon2_analysis.png" alt="Raccoon2 job results analysis"/>
+</p>
+
+## Contact
+If you have any questions or need assistance with BOINC Central, you can contact us via the [BOINC Central forum](https://boinc.berkeley.edu/central/forum_index.php) or by [email](https://boinc.berkeley.edu/anderson/).
+In case of any issues, please report them on the [GitHub repository](https://github.com/BOINC/boinc-apps/issues).
