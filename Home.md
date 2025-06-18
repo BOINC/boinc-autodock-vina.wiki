@@ -131,12 +131,12 @@ where `MGLTOOLS_FOLDER` is the folder where MGLTools is installed.
   <img src="https://github.com/BOINC/Raccoon2_BOINC_Plugin/raw/master/plugin.png" alt="Raccoon2 with BOINC Central plugin installed"/>
 </p>
 
-2. **Prepare Ligands**: You can use the sample ligands provided in the [samples](samples/raccoon2/1iep_ligand.pdbqt) folder.
+2. **Prepare Ligands**: You can use the sample ligands provided in the [samples](samples/raccoon2/1iep_ligand.zip) folder.
 <p align="center">
   <img src="raccoon2_ligands.png" alt="Raccoon2 ligand preparation"/>
 </p>
 
-3. **Prepare Receptors**: You can use the sample receptors provided in the [samples](samples/raccoon2/1iep_receptor.pdbqt) folder.
+3. **Prepare Receptors**: You can use the sample receptors provided in the [samples](samples/raccoon2/1iep_receptor.zip) folder.
 <p align="center">
   <img src="raccoon2_receptors.png" alt="Raccoon2 receptor preparation"/>
 </p>
