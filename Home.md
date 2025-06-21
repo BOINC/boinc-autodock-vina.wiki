@@ -1,5 +1,3 @@
-# DRAFT
-
 # Molecular docking with Autodock4, Vina and Vinardo on BOINC Central
 
 ## Introduction
