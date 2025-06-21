@@ -37,6 +37,14 @@ At the moment, BOINC Central [supports molecular docking](https://boinc.berkeley
 </p>
 
 ## Submitting an AutoDock4 Job
+
+**Watch the video tutorial**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=NJ8sxnipMUs">
+    <img src="https://img.youtube.com/vi/NJ8sxnipMUs/0.jpg" alt="AutoDock4 Logo"/>
+  </a>
+</p>
+
 1. **Prepare Input Files**: Prepare zip archive with receptor maps and zip archive with ligand files. The receptor maps should be in the format required by AutoDock4, and the ligand files should be in PDBQT format. Here are the example files you can use:
    - [Receptor maps](samples/ad4/ad4_receptor_maps.zip)
    - [Ligand files](samples/ad4/ad4_ligand.zip)
