@@ -87,6 +87,14 @@ At the moment, BOINC Central [supports molecular docking](https://boinc.berkeley
    </p>
 
 ## Submitting a Vinardo Job
+
+**Watch the video tutorial**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=dGiZbEje-Ok">
+    <img src="https://img.youtube.com/vi/dGiZbEje-Ok/0.jpg" alt="Vinardo Logo"/>
+  </a>
+</p>
+
 1. **Prepare Input Files**: Prepare zip archive with receptor maps and zip archive with ligand files. The receptor maps should be in the format required by Vinardo, and the ligand files should be in PDBQT format. Here are the example files you can use:
    - [Receptor maps](samples/vinardo/vinardo_receptor.zip)
    - [Ligand files](samples/vinardo/vinardo_ligand.zip)
