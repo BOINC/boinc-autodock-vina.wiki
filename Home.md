@@ -122,6 +122,13 @@ After you got the results and saved them locally, you can retire batch. This wil
 
 ## Alternative Method of Submitting Vina Jobs using Raccoon2
 
+**Watch the video tutorial**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=g7jago5-TvU">
+    <img src="https://img.youtube.com/vi/g7jago5-TvU/0.jpg" alt="Vinardo Logo"/>
+  </a>
+</p>
+
 If you prefer to use a graphical interface for submitting Vina jobs, you can use [Raccoon2](https://autodock.scripps.edu/resources/raccoon2/). Raccoon2 is a user-friendly tool that simplifies the process of preparing and reviewing Vina receptors and ligands. Unfortunately, Raccoon2 does not support submitting jobs to BOINC Central directly, but for your convenience we have made a plugin that allows you to submit Vina jobs to BOINC Central directly from Raccoon2. You can find the plugin [here](https://github.com/BOINC/Raccoon2_BOINC_Plugin).
 
 ### Installation
