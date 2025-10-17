@@ -1,6 +1,6 @@
 # Molecular docking with Autodock4, Vina and Vinardo on BOINC Central
 
-This page explains how to perform molecular docking using [AutoDock4](https://autodock.scripps.edu/), [Vina](https://vina.scripps.edu/), and [Vinardo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0155183) on [BOINC Central](https://boinc.berkeley.edu/central/). This guide will cover the setup and execution of molecular docking simulations.
+This page explains how to perform molecular docking using [AutoDock4](https://autodock.scripps.edu/), [Vina](https://vina.scripps.edu/), and [Vinardo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0155183) on [BOINC Central](https://boinc.berkeley.edu/central/).
 
 1. [Setting Up BOINC Central for Molecular Docking](#setting-up-boinc-central-for-molecular-docking)
 1. [Submitting AutoDock4 Jobs](#submitting-an-autodock4-job)
@@ -8,6 +8,9 @@ This page explains how to perform molecular docking using [AutoDock4](https://au
 1. [Submitting Vinardo Jobs](#submitting-a-vinardo-job)
 1. [Review Submitted Jobs](#review-submitted-jobs)
 1. [Contact](#contact)
+
+We describe a web-based job submission interface.
+For Vina, you can also use [Raccoom2](Submitting-Vina-Jobs-using-Raccoon2).
 
 ## Setting Up BOINC Central for Molecular Docking
 1. **Create an Account**: Visit the [BOINC Central website](https://boinc.berkeley.edu/central/signup.php) and create a free account.
