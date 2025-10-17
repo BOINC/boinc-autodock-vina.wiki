@@ -1,35 +1,13 @@
 # Molecular docking with Autodock4, Vina and Vinardo on BOINC Central
 
-## Introduction
-In this article we will explore how to perform molecular docking using [AutoDock4](https://autodock.scripps.edu/), [Vina](https://vina.scripps.edu/), and [Vinardo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0155183) on [BOINC Central](https://boinc.berkeley.edu/central/). This guide will cover the setup and execution of molecular docking simulations.
+This page explains how to perform molecular docking using [AutoDock4](https://autodock.scripps.edu/), [Vina](https://vina.scripps.edu/), and [Vinardo](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0155183) on [BOINC Central](https://boinc.berkeley.edu/central/). This guide will cover the setup and execution of molecular docking simulations.
 
-1. [What is BOINC?](#what-is-boinc)
-1. [What is BOINC Central?](#what-is-boinc-central)
 1. [Setting Up BOINC Central for Molecular Docking](#setting-up-boinc-central-for-molecular-docking)
 1. [Submitting AutoDock4 Jobs](#submitting-an-autodock4-job)
 1. [Submitting Vina Jobs](#submitting-a-vina-job)
 1. [Submitting Vinardo Jobs](#submitting-a-vinardo-job)
 1. [Review Submitted Jobs](#review-submitted-jobs)
-1. [Alternative Method of Submitting Vina Jobs using Raccoon2](#alternative-method-of-submitting-vina-jobs-using-raccoon2)
-   1. [Installation](#installation)
-   1. [Usage](#usage)
 1. [Contact](#contact)
-
-## What is BOINC?
-<p align="center">
-  <img height="100" src="https://boinc.berkeley.edu/logo/boinc_logo.png" alt="BOINC Logo"/>
-</p>
-
-[BOINC (Berkeley Open Infrastructure for Network Computing)](https://boinc.berkeley.edu/) is an open-source middleware system that enables volunteers to contribute computing power to scientific research projects.
-It allows researchers to harness the processing capabilities of thousands of computers worldwide for large-scale computations.
-
-## What is BOINC Central?
-[BOINC Central](https://boinc.berkeley.edu/central/) is a web-based platform designed to simplify the management and execution of distributed computing projects, such as molecular docking simulations.
-It provides an intuitive interface for submitting, monitoring, and analyzing computational tasks across multiple computers.
-BOINC Central is free to use and it allows researchers to leverage the power of distributed computing to perform complex simulations and analyses that would be infeasible on a single machine.
-At the moment, BOINC Central [supports molecular docking](https://boinc.berkeley.edu/central/show_apps.php) with AutoDock4, Vina, and Vinardo, which are popular tools for predicting how small molecules, such as drugs, bind to a receptor of known 3D structure.
-There are many other projects that can be run on BOINC Central, including simulations of protein folding, molecular dynamics, and more.
-We plan to add more projects in the future, so stay tuned for updates.
 
 ## Setting Up BOINC Central for Molecular Docking
 1. **Create an Account**: Visit the [BOINC Central website](https://boinc.berkeley.edu/central/signup.php) and create a free account.
@@ -163,85 +141,6 @@ After you got the results and saved them locally, you can retire the batch.
 This will remove the batch and all jobs within it, including the results.
 <p align="center">
   <img src="job_status.png" alt="Job status on BOINC Central"/>
-</p>
-
-## Alternative Method of Submitting Vina Jobs using Raccoon2
-
-**Watch the video tutorial**
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=g7jago5-TvU">
-    <img src="https://img.youtube.com/vi/g7jago5-TvU/0.jpg" alt="Vinardo Logo"/>
-  </a>
-</p>
-
-If you prefer to use a graphical interface for submitting Vina jobs,
-you can use [Raccoon2](https://autodock.scripps.edu/resources/raccoon2/).
-Raccoon2 is a user-friendly tool that simplifies the process
-of preparing and reviewing Vina receptors and ligands.
-Unfortunately, Raccoon2 does not support submitting jobs to BOINC Central directly,
-but for your convenience we have made a plugin that allows you to submit Vina jobs to BOINC Central directly from Raccoon2.
-You can find the plugin [here](https://github.com/BOINC/Raccoon2_BOINC_Plugin).
-
-### Installation
-To install the plugin, you need to have Raccoon2 1.5.7 installed
-(could be taken from [here](https://ccsb.scripps.edu/mgltools/downloads/))
-and plugin downloaded from the
-[releases](https://github.com/BOINC/Raccoon2_BOINC_Plugin/releases/tag/v1.0.4)
-
-Then, navigate to the `MGLTOOLS_FOLDER` folder,
-and put `raccoon2_boinc_installer.py` there,
-where `MGLTOOLS_FOLDER` is the folder where MGLTools is installed.
-
-Finally, you can install the plugin using the following command:
-
-#### Linux/Mac:
-
-```bash
-./bin/pythonsh raccoon2_boinc_installer.py install
-```
-
-#### Windows:
-Before running the command, you need to start `cmd` as an administrator,
-then navigate to the `MGLTOOLS_FOLDER` folder.
-
-```bash
-python.exe raccoon2_boinc_installer.py install
-```
-
-where `MGLTOOLS_FOLDER` is the folder where MGLTools is installed.
-
-### Usage
-1. **Open Raccoon2**: Launch Raccoon2 and authenticate with your BOINC Central account.
-<p align="center">
-  <img src="https://github.com/BOINC/Raccoon2_BOINC_Plugin/raw/master/plugin.png" alt="Raccoon2 with BOINC Central plugin installed"/>
-</p>
-
-2. **Prepare Ligands**: You can use the sample ligands provided in the [samples](samples/raccoon2/1iep_ligand.zip) folder.
-<p align="center">
-  <img src="raccoon2_ligands.png" alt="Raccoon2 ligand preparation"/>
-</p>
-
-3. **Prepare Receptors**: You can use the sample receptors provided in the [samples](samples/raccoon2/1iep_receptor.zip) folder.
-<p align="center">
-  <img src="raccoon2_receptors.png" alt="Raccoon2 receptor preparation"/>
-</p>
-
-4. **Configure Docking Parameters**: Set the docking parameters, such as the center and size of the docking box.
-<p align="center">
-  <img src="raccoon2_config.png" alt="Raccoon2 docking parameters"/>
-</p>
-
-5. **Submit Job**: Click the "Submit" button on the Job manager tab to submit the job to BOINC Central.
-All your submitted jobs will be listed in the Job manager tab,
-and you can monitor their status.
-<p align="center">
-  <img src="raccoon2_job_manager.png" alt="Raccoon2 job submission page to BOINC Central"/>
-</p>
-
-6. **Review Results**: After the job is completed,
-you can download the results from the Job manager tab in Raccoon2 and review them later on the Analysis tab.
-<p align="center">
-  <img src="raccoon2_analysis.png" alt="Raccoon2 job results analysis"/>
 </p>
 
 ## Contact
